@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - AttendGrade</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">AttendGrade</a>
+      <button type="button" class="menu-btn" id="menuBtn">Menu</button>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="attendance.html" class="">Attendance Tracker</a></li>
+          <li><a href="cgpa.html" class="">SGPA &amp; CGPA</a></li>
+          <li><a href="scale.html" class="">Scale &amp; History</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <h1>Student Attendance &amp; CGPA Calculator</h1>
+      <p>Track your 75% attendance requirement subject by subject and calculate weighted Semester GPA (SGPA) and Cumulative GPA (CGPA) using a clean 10-point grading scale.</p>
+      <div class="btn-group">
+        <a href="attendance.html" class="btn btn-primary">Open Attendance Tracker</a>
+        <a href="cgpa.html" class="btn btn-outline">Calculate SGPA / CGPA</a>
+      </div>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <h2 id="homeOverall">0%</h2>
+        <p>Overall Attendance</p>
+      </div>
+      <div class="stat-card">
+        <h2 id="homeSubjects">0</h2>
+        <p>Tracked Subjects</p>
+      </div>
+      <div class="stat-card">
+        <h2 id="homeShortage">0</h2>
+        <p>Subjects Below Target</p>
+      </div>
+      <div class="stat-card">
+        <h2 id="homeCgpa">0.00</h2>
+        <p>Saved Cumulative CGPA</p>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <article class="card">
+        <h2>75% Attendance Rule Helper</h2>
+        <p>Most universities require at least 75% attendance in every course. AttendGrade calculates:</p>
+        <ul style="margin-left: 20px; margin-top: 8px;">
+          <li>Your current attendance percentage for each subject.</li>
+          <li>How many consecutive classes you must attend if you are below 75%.</li>
+          <li>How many upcoming classes you can safely miss if you are above 75%.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>10-Point SGPA &amp; CGPA Formula</h2>
+        <p>Every letter grade has a grade point (O = 10 down to F = 0). Weighted SGPA is computed as:</p>
+        <p class="message-box"><strong>SGPA = Sum of (Course Credits &times; Grade Points) / Total Credits</strong></p>
+      </article>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>AttendGrade — Student Attendance &amp; CGPA Calculator | Web Development Mini-Project (2026FSWD100) | Section 57</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

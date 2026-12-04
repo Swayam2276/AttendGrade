@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance Tracker - AttendGrade</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">AttendGrade</a>
+      <button type="button" class="menu-btn" id="menuBtn">Menu</button>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="attendance.html" class="active">Attendance Tracker</a></li>
+          <li><a href="cgpa.html" class="">SGPA &amp; CGPA</a></li>
+          <li><a href="scale.html" class="">Scale &amp; History</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="card">
+      <h2>Add a Subject to Track</h2>
+      <form id="addSubjectForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="subName">Subject Name</label>
+            <input type="text" id="subName" placeholder="e.g., Data Structures">
+          </div>
+          <div class="form-group">
+            <label for="subAttended">Classes Attended</label>
+            <input type="number" id="subAttended" min="0" placeholder="e.g., 15">
+          </div>
+          <div class="form-group">
+            <label for="subTotal">Total Classes Held</label>
+            <input type="number" id="subTotal" min="1" placeholder="e.g., 20">
+          </div>
+          <div class="form-group">
+            <label for="subTarget">Target %</label>
+            <input type="number" id="subTarget" min="50" max="95" value="75">
+          </div>
+        </div>
+        <p class="error-text" id="attError"></p>
+        <button type="submit" class="btn btn-primary">Add Subject</button>
+      </form>
+    </section>
+
+    <section class="two-col" id="subjectList" style="margin-bottom: 24px;"></section>
+
+    <section class="card">
+      <h2>Quick One-Time Attendance Check</h2>
+      <form id="quickCheckForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="qAttended">Classes Attended</label>
+            <input type="number" id="qAttended" min="0" placeholder="14">
+          </div>
+          <div class="form-group">
+            <label for="qTotal">Total Classes</label>
+            <input type="number" id="qTotal" min="1" placeholder="20">
+          </div>
+          <div class="form-group">
+            <label for="qTarget">Target %</label>
+            <input type="number" id="qTarget" min="50" max="95" value="75">
+          </div>
+          <div class="form-group" style="align-self: end;">
+            <button type="submit" class="btn btn-outline" style="width: 100%;">Check Now</button>
+          </div>
+        </div>
+      </form>
+      <div class="message-box" id="quickResult">Enter attended and total classes to check your status immediately.</div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>AttendGrade — Student Attendance &amp; CGPA Calculator | Web Development Mini-Project (2026FSWD100) | Section 57</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

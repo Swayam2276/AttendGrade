@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scale & History - AttendGrade</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">AttendGrade</a>
+      <button type="button" class="menu-btn" id="menuBtn">Menu</button>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="attendance.html" class="">Attendance Tracker</a></li>
+          <li><a href="cgpa.html" class="">SGPA &amp; CGPA</a></li>
+          <li><a href="scale.html" class="active">Scale &amp; History</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="card">
+      <h2>Saved Semester History</h2>
+      <div class="table-box">
+        <table>
+          <thead>
+            <tr>
+              <th>Semester</th>
+              <th>Total Credits</th>
+              <th>SGPA</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="historyBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>10-Point University Grading Scale</h2>
+      <div class="table-box">
+        <table>
+          <thead>
+            <tr>
+              <th>Letter Grade</th>
+              <th>Grade Points</th>
+              <th>Description</th>
+              <th>Marks Range</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>O</strong></td><td>10</td><td>Outstanding</td><td>90% - 100%</td></tr>
+            <tr><td><strong>A+</strong></td><td>9</td><td>Excellent</td><td>80% - 89%</td></tr>
+            <tr><td><strong>A</strong></td><td>8</td><td>Very Good</td><td>70% - 79%</td></tr>
+            <tr><td><strong>B+</strong></td><td>7</td><td>Good</td><td>60% - 69%</td></tr>
+            <tr><td><strong>B</strong></td><td>6</td><td>Above Average</td><td>55% - 59%</td></tr>
+            <tr><td><strong>C</strong></td><td>5</td><td>Average</td><td>50% - 54%</td></tr>
+            <tr><td><strong>P</strong></td><td>4</td><td>Pass</td><td>40% - 49%</td></tr>
+            <tr><td><strong>F</strong></td><td>0</td><td>Fail</td><td>Below 40%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>AttendGrade — Student Attendance &amp; CGPA Calculator | Web Development Mini-Project (2026FSWD100) | Section 57</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

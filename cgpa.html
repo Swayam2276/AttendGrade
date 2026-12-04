@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SGPA & CGPA Calculator - AttendGrade</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">AttendGrade</a>
+      <button type="button" class="menu-btn" id="menuBtn">Menu</button>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="attendance.html" class="">Attendance Tracker</a></li>
+          <li><a href="cgpa.html" class="active">SGPA &amp; CGPA</a></li>
+          <li><a href="scale.html" class="">Scale &amp; History</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="card">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px;">
+        <h2 style="margin-bottom: 0;">Semester SGPA Calculator</h2>
+        <button type="button" id="addRowBtn" class="btn btn-outline">+ Add Subject Row</button>
+      </div>
+
+      <div class="course-row" style="font-weight: bold; font-size: 13px; color: #475569;">
+        <span>Course Name</span>
+        <span>Credits</span>
+        <span>Grade</span>
+        <span>Action</span>
+      </div>
+
+      <div id="courseRows"></div>
+
+      <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 14px;">
+        <button type="button" id="calcSgpaBtn" class="btn btn-primary">Calculate SGPA</button>
+        <input type="text" id="semesterName" placeholder="Semester Name (e.g., Sem 1)" style="padding: 9px; border: 1px solid #cbd5e1; border-radius: 6px;">
+        <button type="button" id="saveSemBtn" class="btn btn-outline">Save to History</button>
+      </div>
+
+      <div class="message-box" id="sgpaResult">Click "Calculate SGPA" to compute your semester result.</div>
+    </section>
+
+    <section class="card">
+      <h2>Cumulative CGPA Calculator</h2>
+      <form id="cgpaForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="prevCgpa">Previous CGPA</label>
+            <input type="number" step="0.01" id="prevCgpa" placeholder="e.g., 8.40">
+          </div>
+          <div class="form-group">
+            <label for="prevCred">Previous Credits</label>
+            <input type="number" id="prevCred" placeholder="e.g., 20">
+          </div>
+          <div class="form-group">
+            <label for="currSgpa">Current SGPA</label>
+            <input type="number" step="0.01" id="currSgpa" placeholder="e.g., 8.90">
+          </div>
+          <div class="form-group">
+            <label for="currCred">Current Credits</label>
+            <input type="number" id="currCred" placeholder="e.g., 18">
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary">Compute Updated CGPA</button>
+      </form>
+      <div class="message-box" id="cgpaResult">Enter your previous and current semester details to calculate overall CGPA.</div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>AttendGrade — Student Attendance &amp; CGPA Calculator | Web Development Mini-Project (2026FSWD100) | Section 57</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
